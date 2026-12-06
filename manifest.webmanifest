@@ -1,8 +1,8 @@
 {
  "id": "/MeidaLaMatayel",
- "name": "מידע למטייל – 25 ערים",
+ "name": "מידע למטייל – 26 ערים",
  "short_name": "מידע למטייל",
- "description": "מידע למטייל – 25 ערים",
+ "description": "מידע למטייל – 26 ערים",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
